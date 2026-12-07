@@ -1,0 +1,13 @@
+# Game data is never committed: bring your own ROM
+*.gba
+*.sav
+*.ss
+*.ss[0-9]
+rom/
+data/
+out/
+work/
+emu/
+dist/
+launcher/bin/
+__pycache__/
